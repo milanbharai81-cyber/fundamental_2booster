@@ -36,6 +36,6 @@ Development Tools: Python IDLE / Visual Studio Code
 text
 Personal-Data-Collector/
 │
-├── personal_data_collector.py
+├── main.py
 ├── README.md
-└── output_screenshot.png
+└── output.png
